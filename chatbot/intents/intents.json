@@ -1,0 +1,103 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "howdy", "hola", "namaste"],
+      "responses": [
+        "Hello! Welcome to MuseMitra 🏛️ How can I help you today?",
+        "Hi there! I'm your MuseMitra assistant. Ask me about museums, bookings, or tickets!",
+        "Namaste! 🙏 How can I assist you with museum tickets today?"
+      ]
+    },
+    {
+      "tag": "timings",
+      "patterns": ["timing", "timings", "opening hours", "what time", "when open", "when close", "opening time", "closing time", "hours", "schedule", "when does the museum open"],
+      "responses": [
+        "Most of our museums are open from 9:00 AM to 6:00 PM. However, timings may vary by museum. You can check specific timings on each museum's detail page.",
+        "Museum hours typically range from 9:00 AM to 7:00 PM. Visit the museum page for exact hours!"
+      ]
+    },
+    {
+      "tag": "ticket_price",
+      "patterns": ["price", "cost", "how much", "ticket price", "fee", "charges", "rate", "pricing", "expensive", "cheap", "affordable"],
+      "responses": [
+        "Ticket prices vary by museum, starting from ₹200. You can see the exact price on each museum's page. We offer great value for the experience!",
+        "Our ticket prices range from ₹200 to ₹300 depending on the museum. Check the Museums page for exact pricing."
+      ]
+    },
+    {
+      "tag": "booking_steps",
+      "patterns": ["how to book", "book ticket", "booking process", "booking steps", "how do i book", "want to book", "book a ticket", "make booking", "reserve", "reservation"],
+      "responses": [
+        "Booking is easy! Here's how:\n1️⃣ Browse museums on the Museums page\n2️⃣ Select a museum and choose an available time slot\n3️⃣ Select number of tickets\n4️⃣ Complete the payment\n5️⃣ You'll get a booking confirmation!\n\nNeed help with any step?",
+        "To book tickets:\n1. Go to Museums page\n2. Pick a museum\n3. Choose a time slot\n4. Enter number of tickets\n5. Pay and you're done! 🎉"
+      ]
+    },
+    {
+      "tag": "cancellation",
+      "patterns": ["cancel", "cancellation", "cancel booking", "refund", "cancel ticket", "how to cancel", "cancellation policy", "cancel my booking"],
+      "responses": [
+        "To cancel a booking:\n1. Go to 'My Bookings' page\n2. Find the booking you want to cancel\n3. Click the 'Cancel' button\n\nRefunds are processed automatically. Please note that cancellations should be made at least 24 hours before the visit.",
+        "You can cancel your booking from the 'My Bookings' section. Just click the cancel button next to your booking. Refunds will be processed to your original payment method."
+      ]
+    },
+    {
+      "tag": "slot_availability",
+      "patterns": ["available", "availability", "slot", "slots", "available slots", "any slot", "time slot", "which slots", "free slots", "open slots"],
+      "responses": [
+        "You can check slot availability on any museum's detail page. We have multiple time slots throughout the day. Slots are updated in real-time!",
+        "To check available slots, go to a museum's page and you'll see all available time slots with remaining capacity. Book early for popular times!"
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": ["payment", "pay", "payment method", "card", "upi", "net banking", "how to pay", "payment options", "debit card", "credit card"],
+      "responses": [
+        "We accept multiple payment methods:\n💳 Credit/Debit Cards\n📱 UPI\n🏦 Net Banking\n\nAll payments are processed securely. You can choose your preferred method during checkout.",
+        "Payment is easy! We support cards, UPI, and net banking. Choose your preferred method at checkout."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "phone", "email", "support", "help", "customer care", "reach you", "get in touch", "complaint"],
+      "responses": [
+        "You can reach us at:\n📧 support@musemitra.com\n📞 +91-1800-MUSEUM (demo)\n\nOur support team is available Mon-Sat, 9 AM - 6 PM.",
+        "Need help? Email us at support@musemitra.com or call +91-1800-MUSEUM. We're here to help!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thank", "appreciate", "helpful", "great", "awesome", "nice"],
+      "responses": [
+        "You're welcome! 😊 Enjoy your museum visit!",
+        "Happy to help! Have a wonderful time at the museum! 🏛️",
+        "My pleasure! Don't hesitate to ask if you need anything else."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "later", "exit", "quit", "close"],
+      "responses": [
+        "Goodbye! Enjoy your museum experience! 🎨",
+        "See you later! Happy museum hopping! 👋",
+        "Bye! Visit again soon! 🏛️"
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": ["what is musemitra", "about", "tell me about", "what do you do", "who are you", "what is this"],
+      "responses": [
+        "MuseMitra is your one-stop platform for discovering and booking museum tickets! We partner with museums across India to make your cultural exploration seamless and enjoyable. 🏛️",
+        "I'm the MuseMitra chatbot! MuseMitra helps you explore museums, check availability, and book tickets online — all in one place."
+      ]
+    },
+    {
+      "tag": "museums_list",
+      "patterns": ["which museums", "list museums", "what museums", "show museums", "museums available", "how many museums"],
+      "responses": [
+        "We currently feature several museums including the National Museum of Art, Science Discovery Center, and Heritage History Museum. Check the Museums page for the full list and details!",
+        "Head to our Museums page to see all available museums with descriptions, locations, and ticket prices!"
+      ]
+    }
+  ]
+}
